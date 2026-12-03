@@ -20,10 +20,10 @@
 
 ### 검증 자료
 
-- [운영자 검토·승인 QA — `feature/t13-ai-integration` 브랜치](https://github.com/momoorr/MOA/blob/feature/t13-ai-integration/docs/16_t13_operator_integration_qa_20261110.md)
+- [운영자 검토·승인 QA — `main` 브랜치](https://github.com/momoorr/MOA/blob/main/docs/16_t13_operator_integration_qa_20261110.md)
 - [기획 변경·오류 대응 기록 — `main` 브랜치](https://github.com/momoorr/MOA/blob/main/docs/15_planning_decisions_and_changes_20261109.md)
 
-**문서 읽기 안내:** 아래에 남은 2026-10-28~11-06 개발 현황은 당시 시점의 기록입니다. 현재 상태를 판단할 때는 위 2026-11-10 검증 내용을 먼저 확인해 주세요. 운영자 기능의 최신 작업은 `feature/t13-ai-integration` 브랜치에 있으며, `main`에 병합된 것으로 간주하지 않습니다.
+**문서 읽기 안내:** 아래에 남은 2026-10-28~11-06 개발 현황은 당시 시점의 기록입니다. 현재 상태를 판단할 때는 위 2026-11-10 검증 내용을 먼저 확인해 주세요. 운영자 기능(`web/`, `supabase/`)은 2026-12-03에 `main`으로 병합했으며, 병합 이후 기능 변경은 없습니다.
 
 **AI 기반 기업교육 운영 문의 관리 서비스**
 
